@@ -1,165 +1,96 @@
-# DSA (Data Structures and Algorithms) - Complete Index
+# DSA + System Design + ML System Design — Master Index
+### Target: Top-10 global company offer, ~2 Cr/yr (from 18 LPA, 7 YOE Data Scientist/AI Engineer)
 
 ## Overview
-This is a comprehensive Data Structures and Algorithms learning resource organized by topics and difficulty levels.
+Every folder below now has its own **`INDEX.md`** with: concepts (basic → extra-hard), best free + paid resources, curated coding problems by difficulty, and a mastery checklist. This root file is your **navigation hub + 6-month roadmap**. Open each folder's `INDEX.md` for the deep content.
+
+👉 **Tracking progress?** Use [`PROGRESS.md`](PROGRESS.md) (Month 1 checklist) + `_templates/solution_template.py` — create one `<slug>.py` file per problem inside its topic folder, then check it off in `PROGRESS.md`.
 
 ---
 
-## 📑 Table of Contents
+## 🗺️ 6-Month Roadmap (adjust pace as needed, ~15-20 hrs/week)
 
-### 0. Test & Setup
-- **Folder**: `0.Test/`
-  - `flow.md` - Flow documentation
-  - `hello.py` - Test file
+| Month | Focus | Folders |
+|---|---|---|
+| **1** | Rebuild fundamentals + core linear DS | `1. Logic Building`, `2. Complexities`, `3. Array`, `4. Searching`, `5. Sorting`, `6. Hashing` |
+| **2** | Patterns + linear structures | `7. Two Pointer`, `8. Sliding Window`, `9. Prefix Sum`, `10. String`, `11. Recursion`, `13. Linked List`, `14. Stack`, `15. Queue`, `16. Deque` |
+| **3** | Non-linear structures + start System Design | `12. Matrix`, `17. Tree`, `18. Heap`, `24. System Design` (LLD first) |
+| **4** | Graphs + Greedy + start DP | `19. Graph`, `20. Greedy Algorithm`, `21. Dynamic Programming` (patterns 1-7) |
+| **5** | Finish DP + Advanced DS + Other Algorithms + ML System Design | `21. Dynamic Programming` (patterns 8-13), `22. Advanced DS`, `23. Other Algorithms`, `25. ML System Design` |
+| **6** | Mock interviews, gaps, CS fundamentals, behavioral, negotiation | `26. CS Fundamentals`, `27. Behavioral`, full mock interview loops (Pramp/interviewing.io), revisit weak topics |
 
-### 1. Logic Building
-- **Folder**: `1. Logic Building/`
-  
-  #### 1.1 Concepts
-  - **Subfolder**: `1.Concepts/`
-    - `1.md` - Concept documentation
-    - `Maths for Computer Science.docs` - Math reference
-    - `1.mdp` - Markdown presentation file
-  
-  #### 1.2 Problem Sets
-  - **Subfolder**: `2.Basic Problems/` - Basic level problems
-  - **Subfolder**: `3.Easy Problems/` - Easy level problems
-  - **Subfolder**: `4.Medium Problems/` - Medium level problems
-  - **Subfolder**: `5.Hard Problems/` - Hard level problems
-
-### 2. Learn about Complexities
-- **Folder**: `2. Learn about Complexities/`
-  - Time and Space complexity analysis
-
-### 3. Array
-- **Folder**: `3. Array/`
-  - Array manipulation and algorithms
-
-### 4. Searching Algorithms
-- **Folder**: `4. Searching Algorithms/`
-  - Linear search, Binary search, and other searching techniques
-
-### 5. Sorting Algorithm
-- **Folder**: `5. Sorting Algorithm/`
-  - Bubble sort, Quick sort, Merge sort, and other sorting techniques
-
-### 6. Hashing
-- **Folder**: `6. Hashing/`
-  - Hash tables, Hash maps, and hashing concepts
-
-### 7. Two Pointer Technique
-- **Folder**: `7. Two Pointer Technique/`
-  - Two pointer approach problems and solutions
-
-### 8. Window Sliding Technique
-- **Folder**: `8. Window Sliding Technique/`
-  - Sliding window pattern problems
-
-### 9. Prefix Sum Technique
-- **Folder**: `9. Prefix Sum Technique/`
-  - Prefix sum and cumulative sum techniques
-
-### 10. String
-- **Folder**: `10. String/`
-  - String manipulation, pattern matching, and algorithms
-
-### 11. Recursion
-- **Folder**: `11. Recursion/`
-  - Recursive algorithms and backtracking
-
-### 12. Matrix
-- **Folder**: `12. Matrix/`
-  
-  #### 12.1 Grid
-  - **Subfolder**: `Grid/` - Grid-based problems
-
-### 13. Linked List
-- **Folder**: `13. Linked List/`
-  - Singly linked list, Doubly linked list, operations
-
-### 14. Stack
-- **Folder**: `14. Stack/`
-  - Stack data structure and applications
-
-### 15. Queue
-- **Folder**: `15. Queue/`
-  - Queue data structure and applications
-
-### 16. Deque
-- **Folder**: `16. Deque/`
-  - Double-ended queue data structure
-
-### 17. Tree
-- **Folder**: `17. Tree/`
-  - Binary trees, BST, tree traversal, and algorithms
-
-### 18. Heap
-- **Folder**: `18. Heap/`
-  - Min heap, Max heap, priority queue, and heap algorithms
-
-### 19. Graph
-- **Folder**: `19. Graph/`
-  - Graph representation, traversal, shortest path, and algorithms
-
-### 20. Greedy Algorithm
-- **Folder**: `20. Greedy Algorithm/`
-  - Greedy approach and optimization problems
-
-### 21. Dynamic Programming
-- **Folder**: `21. Dynamic Programming/`
-  - DP concepts, memoization, tabulation, and problems
-
-### 22. Advanced Data Structure and Algorithms
-- **Folder**: `22. Advanced Data Structure and Algorithms/`
-  - Advanced topics and complex algorithms
-
-### 23. Other Algorithms
-- **Folder**: `23. Other Algorithms/`
-  
-  #### 23.1 Bitwise Algorithms
-  - **Subfolder**: `1.Bitwise Algorithms/` - Bit manipulation techniques
-  
-  #### 23.2 Backtracking Algorithm
-  - **Subfolder**: `2.Backtracking Algorithm/` - Backtracking approach
-  
-  #### 23.3 Divide and Conquer
-  - **Subfolder**: `3.Divide and conquer/` - Divide and conquer paradigm
-  
-  #### 23.4 Branch and Bound
-  - **Subfolder**: `4.Branch and Bound/` - Branch and bound technique
-  
-  #### 23.5 Geometric Algorithms
-  - **Subfolder**: `5.Geometric algorithms/` - Geometric problem solving
-  
-  #### 23.6 Randomized Algorithms
-  - **Subfolder**: `5.Randomized algorithms/` - Randomized algorithm techniques
+Run `24. System Design` and `25. ML System Design` **in parallel** throughout, ~2-3 hrs/week each, starting Month 3 — these compound slowly and need long runway.
 
 ---
 
-## 📄 Root Level Files
+## 📑 Folder Index (click into each for full content)
 
-- **README.md** - Main documentation
-- **INDEX.md** - This file (Complete index of all contents)
+### Core DSA
+0. [`0.Test/`](0.Test/) — sandbox, not part of curriculum
+1. [`1. Logic Building/INDEX.md`](1.%20Logic%20Building/INDEX.md) — programming fluency, discrete math, problem-solving warm-up
+2. [`2. Learn about Complexities/INDEX.md`](2.%20Learn%20about%20Complexities/INDEX.md) — Big-O, Master Theorem, amortized analysis, P/NP
+3. [`3. Array/INDEX.md`](3.%20Array/INDEX.md) — Kadane's, Dutch flag, cyclic sort, intervals
+4. [`4. Searching Algorithms/INDEX.md`](4.%20Searching%20Algorithms/INDEX.md) — binary search + "search on answer" pattern
+5. [`5. Sorting Algorithm/INDEX.md`](5.%20Sorting%20Algorithm/INDEX.md) — all classic sorts, Timsort, external sorting
+6. [`6. Hashing/INDEX.md`](6.%20Hashing/INDEX.md) — hashmaps, LRU/LFU cache, consistent hashing, Bloom filters
+7. [`7. Two Pointer Technique/INDEX.md`](7.%20Two%20Pointer%20Technique/INDEX.md)
+8. [`8. Window Sliding Technique/INDEX.md`](8.%20Window%20Sliding%20Technique/INDEX.md)
+9. [`9. Prefix Sum Technique/INDEX.md`](9.%20Prefix%20Sum%20Technique/INDEX.md) — incl. Fenwick Tree intro
+10. [`10. String/INDEX.md`](10.%20String/INDEX.md) — KMP, Z-algorithm, Rabin-Karp, Manacher's, Trie, Aho-Corasick
+11. [`11. Recursion/INDEX.md`](11.%20Recursion/INDEX.md) — backtracking template, subsets/permutations/N-Queens
+12. [`12. Matrix/INDEX.md`](12.%20Matrix/INDEX.md) — grid as graph, BFS/DFS/Union-Find/A* on grids
+13. [`13. Linked List/INDEX.md`](13.%20Linked%20List/INDEX.md) — LRU/LFU cache, cycle detection, skip list
+14. [`14. Stack/INDEX.md`](14.%20Stack/INDEX.md) — monotonic stack, histogram, calculator, expression parsing
+15. [`15. Queue/INDEX.md`](15.%20Queue/INDEX.md) — BFS, multi-source BFS, circular queue
+16. [`16. Deque/INDEX.md`](16.%20Deque/INDEX.md) — monotonic deque, 0-1 BFS
+17. [`17. Tree/INDEX.md`](17.%20Tree/INDEX.md) — BST, AVL/Red-Black, Segment Tree, B-Tree, HLD
+18. [`18. Heap/INDEX.md`](18.%20Heap/INDEX.md) — priority queue, Dijkstra's, Fibonacci heap
+19. [`19. Graph/INDEX.md`](19.%20Graph/INDEX.md) — BFS/DFS/Union-Find/Dijkstra/Bellman-Ford/Floyd-Warshall/MST/Max-Flow
+20. [`20. Greedy Algorithm/INDEX.md`](20.%20Greedy%20Algorithm/INDEX.md) — exchange argument, Huffman coding, matroids
+21. [`21. Dynamic Programming/INDEX.md`](21.%20Dynamic%20Programming/INDEX.md) — all 13 DP patterns, the highest-leverage topic
+22. [`22. Advanced Data Structure and Algorithms/INDEX.md`](22.%20Advanced%20Data%20Structure%20and%20Algorithms/INDEX.md) — Segment/Fenwick Tree, Sparse Table, Mo's, HLD, reservoir sampling
+23. [`23. Other Algorithms/INDEX.md`](23.%20Other%20Algorithms/INDEX.md) — overview, see subfolders:
+    - [`1.Bitwise Algorithms/INDEX.md`](23.%20Other%20Algorithms/1.Bitwise%20Algorithms/INDEX.md)
+    - [`2.Backtracking Algorithm/INDEX.md`](23.%20Other%20Algorithms/2.Backtracking%20Algorithm/INDEX.md)
+    - [`3.Divide and conquer/INDEX.md`](23.%20Other%20Algorithms/3.Divide%20and%20conquer/INDEX.md) — incl. FFT, Karatsuba, Strassen's
+    - [`4.Branch and Bound/INDEX.md`](23.%20Other%20Algorithms/4.Branch%20and%20Bound/INDEX.md)
+    - [`5.Geometric algorithms/INDEX.md`](23.%20Other%20Algorithms/5.Geometric%20algorithms/INDEX.md) — Convex Hull, KD-Tree, Sweep Line
+    - [`5.Randomized algorithms/INDEX.md`](23.%20Other%20Algorithms/5.Randomized%20algorithms/INDEX.md) — Reservoir Sampling, MinHash, LSH (vector search!)
+
+### Beyond Pure DSA (added for top-tier / senior-level rounds)
+24. [`24. System Design/INDEX.md`](24.%20System%20Design/INDEX.md) — LLD (OOD, design patterns) + HLD (scaling, caching, consensus, real system designs)
+25. [`25. ML System Design/INDEX.md`](25.%20ML%20System%20Design/INDEX.md) — RecSys, ranking, fraud detection, **RAG & LLM system design** (critical for 2025-26 AI Engineer market)
+26. [`26. CS Fundamentals/INDEX.md`](26.%20CS%20Fundamentals/INDEX.md) — OS (GIL, concurrency, deadlock), DBMS (ACID, indexing, SQL), Networks, OOP/Python internals
+27. [`27. Behavioral and Interview Prep/INDEX.md`](27.%20Behavioral%20and%20Interview%20Prep/INDEX.md) — STAR stories, leadership principles, comp negotiation (levels.fyi)
 
 ---
 
 ## 🎯 Quick Navigation Guide
 
 ### By Difficulty Level
-- **Beginner**: Start with `1. Logic Building` → `2.Basic Problems`
-- **Intermediate**: Move to fundamental data structures (`3. Array`, `4. Searching Algorithms`, `5. Sorting Algorithm`)
-- **Advanced**: Explore `17. Tree`, `18. Heap`, `19. Graph`, `21. Dynamic Programming`
+- **Beginner**: `1. Logic Building` → `2. Complexities` → `3. Array`
+- **Intermediate**: `4-11` (searching, sorting, hashing, patterns, string, recursion) → `12-16` (matrix, LL, stack, queue, deque)
+- **Advanced**: `17. Tree`, `18. Heap`, `19. Graph`, `21. Dynamic Programming`
+- **Extra-Hard / Top-10 differentiator**: `22. Advanced DS`, `23. Other Algorithms`, `24-25. System Design/ML System Design`
 
 ### By Technique
-- **Pattern Matching**: `7. Two Pointer Technique`, `8. Window Sliding Technique`, `9. Prefix Sum Technique`
-- **Optimization**: `20. Greedy Algorithm`, `21. Dynamic Programming`
-- **Complex Problems**: `23. Other Algorithms` (Backtracking, Divide & Conquer, etc.)
+- **Pattern Matching**: `7. Two Pointer`, `8. Sliding Window`, `9. Prefix Sum`
+- **Optimization**: `20. Greedy`, `21. Dynamic Programming`
+- **Complex/Exhaustive Search**: `23. Other Algorithms` (Backtracking, D&C, Branch & Bound)
+- **Randomness & Scale (your DS edge)**: `23.6 Randomized Algorithms`, `25. ML System Design`
 
 ### By Data Structure
 - **Linear**: `3. Array`, `13. Linked List`, `14. Stack`, `15. Queue`, `16. Deque`
 - **Hierarchical**: `17. Tree`, `18. Heap`
 - **Non-Linear**: `19. Graph`
-- **Specialized**: `6. Hashing`, `10. String`, `12. Matrix`
+- **Specialized**: `6. Hashing`, `10. String`, `12. Matrix`, `22. Advanced DS`
+
+### For Your AI/DS Background Specifically — Don't Skip These
+- Consistent Hashing & Bloom Filters (`6. Hashing`)
+- Reservoir Sampling, MinHash, LSH (`23.6 Randomized Algorithms`) — connects to vector search
+- Strassen's/FFT (`23.3 Divide and conquer`) — connects to ML linear algebra
+- KD-Tree (`23.5 Geometric algorithms`) — connects to KNN
+- Full RAG/LLM system design (`25. ML System Design`) — your biggest differentiator vs pure-SDE candidates
 
 ---
 
@@ -168,63 +99,60 @@ This is a comprehensive Data Structures and Algorithms learning resource organiz
 ```
 DSA/
 ├── 0.Test/
-│   ├── flow.md
-│   └── hello.py
-├── 1. Logic Building/
+├── 1. Logic Building/            (INDEX.md ✅)
 │   ├── 1.Concepts/
-│   │   ├── 1.md
-│   │   ├── Maths for Computer Science.docs
-│   │   └── 1.mdp
 │   ├── 2.Basic Problems/
 │   ├── 3.Easy Problems/
 │   ├── 4.Medium Problems/
 │   └── 5.Hard Problems/
-├── 2. Learn about Complexities/
-├── 3. Array/
-├── 4. Searching Algorithms/
-├── 5. Sorting Algorithm/
-├── 6. Hashing/
-├── 7. Two Pointer Technique/
-├── 8. Window Sliding Technique/
-├── 9. Prefix Sum Technique/
-├── 10. String/
-├── 11. Recursion/
-├── 12. Matrix/
+├── 2. Learn about Complexities/   (INDEX.md ✅)
+├── 3. Array/                      (INDEX.md ✅)
+├── 4. Searching Algorithms/       (INDEX.md ✅)
+├── 5. Sorting Algorithm/          (INDEX.md ✅)
+├── 6. Hashing/                    (INDEX.md ✅)
+├── 7. Two Pointer Technique/      (INDEX.md ✅)
+├── 8. Window Sliding Technique/   (INDEX.md ✅)
+├── 9. Prefix Sum Technique/       (INDEX.md ✅)
+├── 10. String/                    (INDEX.md ✅)
+├── 11. Recursion/                 (INDEX.md ✅)
+├── 12. Matrix/                    (INDEX.md ✅)
 │   └── Grid/
-├── 13. Linked List/
-├── 14. Stack/
-├── 15. Queue/
-├── 16. Deque/
-├── 17. Tree/
-├── 18. Heap/
-├── 19. Graph/
-├── 20. Greedy Algorithm/
-├── 21. Dynamic Programming/
-├── 22. Advanced Data Structure and Algorithms/
-├── 23. Other Algorithms/
-│   ├── 1.Bitwise Algorithms/
-│   ├── 2.Backtracking Algorithm/
-│   ├── 3.Divide and conquer/
-│   ├── 4.Branch and Bound/
-│   ├── 5.Geometric algorithms/
-│   └── 5.Randomized algorithms/
+├── 13. Linked List/                (INDEX.md ✅)
+├── 14. Stack/                      (INDEX.md ✅)
+├── 15. Queue/                      (INDEX.md ✅)
+├── 16. Deque/                      (INDEX.md ✅)
+├── 17. Tree/                       (INDEX.md ✅)
+├── 18. Heap/                       (INDEX.md ✅)
+├── 19. Graph/                      (INDEX.md ✅)
+├── 20. Greedy Algorithm/           (INDEX.md ✅)
+├── 21. Dynamic Programming/        (INDEX.md ✅)
+├── 22. Advanced Data Structure and Algorithms/  (INDEX.md ✅)
+├── 23. Other Algorithms/           (INDEX.md ✅)
+│   ├── 1.Bitwise Algorithms/       (INDEX.md ✅)
+│   ├── 2.Backtracking Algorithm/   (INDEX.md ✅)
+│   ├── 3.Divide and conquer/       (INDEX.md ✅)
+│   ├── 4.Branch and Bound/         (INDEX.md ✅)
+│   ├── 5.Geometric algorithms/     (INDEX.md ✅)
+│   └── 5.Randomized algorithms/    (INDEX.md ✅)
+├── 24. System Design/               (INDEX.md ✅ NEW)
+├── 25. ML System Design/            (INDEX.md ✅ NEW)
+├── 26. CS Fundamentals/             (INDEX.md ✅ NEW)
+├── 27. Behavioral and Interview Prep/ (INDEX.md ✅ NEW)
 ├── README.md
 └── INDEX.md (this file)
 ```
 
 ---
 
-## 💡 Tips for Using This Resource
-
-1. **Start with Basics**: Begin in `1. Logic Building` to understand fundamental concepts
-2. **Learn Complexities**: Refer to `2. Learn about Complexities` to understand time/space analysis
-3. **Master Data Structures**: Build strong fundamentals with arrays, linked lists, and basic structures
-4. **Progress to Advanced**: Move to trees, graphs, and dynamic programming
-5. **Practice Techniques**: Use the technique folders (`7`, `8`, `9`) for pattern recognition
-6. **Solve Problems**: Each difficulty level has associated problem sets
+## 💡 How To Use This Resource
+1. Follow the 6-month roadmap table above, folder by folder.
+2. Inside each folder, read its `INDEX.md` top to bottom: concepts → resources → curated problems → checklist.
+3. Solve problems **inside** each numbered folder (create solution files there) — keep one file per problem, named after the problem slug.
+4. Check off the "Mastery Checklist" at the bottom of each `INDEX.md` before moving to the next folder.
+5. Run `24. System Design` + `25. ML System Design` in parallel from Month 3 onward — don't leave them for the last month.
+6. In the final month, do 8-10 timed mock interviews (Pramp/interviewing.io) mixing DSA + System Design + ML System Design + Behavioral.
 
 ---
 
-**Last Updated**: 30 May 2026
-**Total Topics Covered**: 23+ major areas
-**Status**: Comprehensive DSA Learning Resource
+**Total Topics Covered**: 27 major areas (23 DSA + 4 new: System Design, ML System Design, CS Fundamentals, Behavioral)
+**Status**: Comprehensive, resource-linked, problem-curated learning path for top-10 global company prep
