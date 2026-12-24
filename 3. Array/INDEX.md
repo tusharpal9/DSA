@@ -1,5 +1,9 @@
 # 3. Array — Foundation Data Structure
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Kadane's, Dutch flag, merge intervals, prefix/suffix, quickselect. Core of NeetCode 150.  
+> **Skip / later:** 2D Kadane, segment tree/BIT here (covered later if time allows).
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

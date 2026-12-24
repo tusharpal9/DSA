@@ -1,5 +1,9 @@
 # 15. Queue
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
+> **Focus on:** BFS, circular queue, task scheduler. Thread-safe/blocking queue is useful for AI serving rounds.  
+> **Skip / later:** Lazy-deletion priority queues.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

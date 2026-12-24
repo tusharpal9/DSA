@@ -1,5 +1,9 @@
 # 23.4 Branch and Bound
 
+> **⭐ Priority for my target (senior AI engineer roles): ⚪ OPTIONAL / skip**  
+> **Focus on:** Not asked in AI engineer interviews.  
+> **Skip / later:** Whole folder.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

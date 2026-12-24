@@ -1,5 +1,9 @@
 # 8. Window Sliding Technique
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Fixed and variable windows, atMost(K) trick, monotonic deque for window max.  
+> **Skip / later:** Multi-dimensional windows, monotonic queue DP optimisation.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

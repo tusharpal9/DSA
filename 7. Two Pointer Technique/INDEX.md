@@ -1,5 +1,9 @@
 # 7. Two Pointer Technique
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Opposite-direction, fast/slow, 3Sum family.  
+> **Skip / later:** Two-pointer DP optimisations.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

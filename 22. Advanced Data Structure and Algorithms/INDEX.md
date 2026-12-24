@@ -1,5 +1,9 @@
 # 22. Advanced Data Structures & Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): ⚪ OPTIONAL**  
+> **Focus on:** Only after folders 3-21 and 24-25 are on track. Union-Find and Trie are already covered in other folders.  
+> **Skip / later:** Everything here unless a target company's tagged questions need it.
+
 > This folder is your differentiator for **top 10 global companies / research-heavy AI roles**. Most candidates never study this — mastering it puts you in the top percentile.
 
 ## 📚 Topics to Master
@@ -27,7 +31,7 @@
 - **Randomized Algorithms**: Randomized QuickSort, Skip Lists, Reservoir Sampling — **especially relevant to your Data Science background**, know Reservoir Sampling cold (asked for streaming data sampling)
 - **String matching automata**: Aho-Corasick (multi-pattern), Suffix Automaton
 
-### Theoretical CS (for research/quant-adjacent roles)
+### Theoretical CS (optional, research-adjacent roles only)
 - NP-Completeness reductions (be able to reduce a known NP-Complete problem to a new one)
 - Approximation algorithms (for NP-Hard problems: Vertex Cover, TSP, Set Cover)
 - Amortized analysis (aggregate/accounting/potential methods — see Topic 2)

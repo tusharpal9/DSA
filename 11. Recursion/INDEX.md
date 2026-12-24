@@ -1,5 +1,9 @@
 # 11. Recursion & Backtracking Foundations
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Choose-explore-unchoose template, subsets/permutations/combination sum, memoisation.  
+> **Skip / later:** Bitmask backtracking, branch and bound.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

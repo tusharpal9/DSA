@@ -1,5 +1,9 @@
 # 9. Prefix Sum Technique
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Prefix sum + hashmap (subarray sum = k), difference array, 2D prefix sum.  
+> **Skip / later:** Fenwick tree / 2D BIT (optional, only after core topics).
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic
@@ -18,7 +22,7 @@
 - Weighted prefix sum for scheduling/interval problems
 
 ### Extra-Hard / Competitive
-- Fenwick Tree (Binary Indexed Tree) as a **dynamic prefix sum** structure — O(log n) point-update + range-query (bridges to Topic 22, must-know for competitive/quant interviews)
+- Fenwick Tree (Binary Indexed Tree) as a **dynamic prefix sum** structure — O(log n) point-update + range-query (bridges to Topic 22, optional for AI engineer interviews)
 - Segment Tree as generalized prefix-sum structure supporting range-min/max/gcd, not just sum
 - 2D Binary Indexed Tree for dynamic 2D range sum queries
 

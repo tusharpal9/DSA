@@ -1,5 +1,9 @@
 # 10. String Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Palindromes, anagrams, parsing, Trie, string DP. Know what KMP/Rabin-Karp do in one line each.  
+> **Skip / later:** Suffix array/automaton, Aho-Corasick, Manacher's (optional), Z-algorithm implementation.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

@@ -1,6 +1,10 @@
 # 21. Dynamic Programming (DP)
 
-> This is the single highest-leverage topic for top-tier interviews (Google, Meta, quant/HFT, top AI labs). Budget the most time here.
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST (patterns 1-7 + 10)**  
+> **Focus on:** 1D DP, knapsack, LCS/edit distance, LIS, palindrome DP, grid DP, stocks, tree DP. Patterns 8 (intervals) = SHOULD.  
+> **Skip / later:** Patterns 9, 11, 12, 13 and every Extra-Hard optimisation (Knuth, CHT, SOS, profile DP).
+
+> This is the single highest-leverage topic for top-tier interviews (Google, Meta, Amazon, Microsoft). Budget the most DSA time here, but focus on the common patterns (1-7, 10), not competitive-programming optimisations.
 
 ## 📚 Concepts (Basic → Extra-Hard)
 

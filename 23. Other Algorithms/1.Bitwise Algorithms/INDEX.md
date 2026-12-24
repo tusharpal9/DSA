@@ -1,5 +1,9 @@
 # 23.1 Bitwise Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD (2-3 days)**  
+> **Focus on:** XOR tricks, count bits, single number, subsets via bitmask.  
+> **Skip / later:** Advanced bit DP.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

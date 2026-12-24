@@ -1,5 +1,9 @@
 # 18. Heap / Priority Queue
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Top-K, k-way merge, two heaps (median of stream), Dijkstra's priority queue. Very common in AI/data roles.  
+> **Skip / later:** Fibonacci/binomial heaps.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

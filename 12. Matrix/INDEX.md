@@ -1,5 +1,9 @@
 # 12. Matrix / Grid Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Grid BFS/DFS, multi-source BFS, grid DP, Union-Find on grids.  
+> **Skip / later:** 2D segment tree, matrix exponentiation, convex hull trick, A* (optional).
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

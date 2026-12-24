@@ -1,6 +1,10 @@
 # 24. System Design (Low-Level + High-Level Design, HLD/LLD)
 
-> Top 10 global companies (Google, Meta, Amazon, Netflix, Stripe, top hedge funds' tech teams) test System Design heavily for 7+ YOE candidates — often MORE than pure DSA at your experience level. This folder is as important as any DSA topic here.
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** HLD framework, caching, queues, DB scaling, rate limiter, plus AI-infra designs (LLM gateway, vector search, semantic cache).  
+> **Skip / later:** Building Paxos/Raft details beyond a high-level explanation, CRDT internals.
+
+> Top product companies (Google, Microsoft, Amazon, Atlassian, Uber, Flipkart, Razorpay, Databricks, plus remote-first and NZ tech companies) test System Design heavily for 8+ years candidates — often MORE than pure DSA at your experience level. This folder is as important as any DSA topic here.
 
 ## 📚 Concepts (Basic → Extra-Hard)
 
@@ -31,6 +35,16 @@
 - Multi-region active-active architecture, disaster recovery (RPO/RTO)
 - Designing a distributed rate limiter/config system used by thousands of services (real Staff Engineer-level problem)
 - Vector database / embeddings search infra design (bridges directly into `25. ML System Design/`)
+
+### 🤖 AI-Infra Designs (added for senior AI engineer roles — practise these first)
+These are the HLD questions an AI engineer is most likely to get. Use the same framework (requirements → estimates → design → deep dive → trade-offs):
+- Design an **LLM gateway / proxy** used by many internal teams (auth, per-team rate limits and quotas, model routing, fallback, cost tracking, logging)
+- Design a **semantic cache** for LLM responses (embedding lookup, similarity threshold, invalidation, privacy)
+- Design a **vector search service** for 100M+ embeddings (ANN index choice HNSW/IVF, sharding, filtering, re-indexing, freshness)
+- Design a **document ingestion pipeline** for RAG (parsing PDFs, chunking, embedding at scale, incremental updates, PII redaction)
+- Design a **real-time inference API** with p99 latency targets (autoscaling GPUs, batching, queueing, timeouts, canary rollout)
+- Design an **LLM observability / tracing system** (prompts, tokens, latency, cost, feedback, eval scores)
+- Healthcare angle (from your Optum work): design with **PHI/PII handling, audit logs, data residency and access control** — a strong talking point in interviews
 
 ---
 

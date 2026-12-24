@@ -1,5 +1,9 @@
 # 23.2 Backtracking Algorithm (Deep Dive)
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
+> **Focus on:** Already covered in `11. Recursion`; use this folder only for extra practice.  
+> **Skip / later:** Heavy constraint-solver problems.
+
 > Overlaps with Topic 11 (Recursion). This subfolder is for treating Backtracking as its **own paradigm** — constraint satisfaction, exhaustive search with pruning — separate from basic recursion warm-ups.
 
 ## 📚 Concepts (Basic → Extra-Hard)

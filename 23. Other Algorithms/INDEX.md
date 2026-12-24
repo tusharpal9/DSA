@@ -1,5 +1,9 @@
 # 23. Other Algorithms — Overview
 
+> **⭐ Priority for my target (senior AI engineer roles): ⚪ OPTIONAL (except bitwise basics and randomised algorithms)**  
+> **Focus on:** Bitwise basics (2-3 days) and reservoir sampling / MinHash / LSH (relevant to vector search).  
+> **Skip / later:** Branch and bound, geometric algorithms, FFT/Strassen implementation.
+
 This folder groups specialized algorithmic paradigms that don't fit neatly into a single data structure. Each subfolder has its own detailed `INDEX.md`. Read this file first for the big picture, then dive into subfolders.
 
 ## 📂 Subfolders

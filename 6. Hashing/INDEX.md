@@ -1,5 +1,9 @@
 # 6. Hashing
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Hashmap patterns, LRU cache, Python dict internals at a high level. Consistent hashing and Bloom filters: learn for System Design.  
+> **Skip / later:** Perfect hashing, cuckoo hashing, CPython source deep-dive.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

@@ -1,6 +1,10 @@
 # 2. Time & Space Complexity — Big-O Analysis
 
-> **Goal:** Every answer you give in an interview must come with complexity analysis, unprompted. This is non-negotiable at top companies (Google, Jane Street, DE Shaw, top AI labs). Weak Big-O intuition is the #1 reason experienced candidates fail rounds despite correct code.
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Big-O of loops/recursion, Master Theorem (basic use), amortized O(1) append, space complexity of recursion.  
+> **Skip / later:** Potential/accounting method proofs, Akra-Bazzi, cache-oblivious algorithms, deep P vs NP theory (just know the definitions).
+
+> **Goal:** Every answer you give in an interview must come with complexity analysis, unprompted. This is non-negotiable at top companies (Google, Microsoft, Amazon, Atlassian, top AI product companies). Weak Big-O intuition is the #1 reason experienced candidates fail rounds despite correct code.
 
 ## 📚 Concepts (Basic → Advanced → Extra)
 

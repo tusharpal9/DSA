@@ -1,5 +1,9 @@
 # 4. Searching Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** One binary search template, rotated arrays, binary search on answer (koko, ship packages, split array).  
+> **Skip / later:** Parallel binary search, interpolation/Fibonacci search.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic
@@ -19,7 +23,7 @@
 - Allocate minimum pages / split array largest sum / Aggressive cows (binary search on answer classics)
 
 ### Extra-Hard / Competitive
-- Median of two sorted arrays in O(log(min(n,m))) — partition-based binary search (very tough, frequently asked at top-tier quant/product companies)
+- Median of two sorted arrays in O(log(min(n,m))) — partition-based binary search (very tough, asked at some top product companies; attempt only after the Medium list is solid)
 - Interpolation search, Fibonacci search (rare but shows depth)
 - Parallel binary search / binary search with persistence (competitive programming territory)
 

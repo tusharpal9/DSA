@@ -1,5 +1,9 @@
 # 20. Greedy Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
+> **Focus on:** Intervals, jump game, gas station, task scheduling, Huffman idea.  
+> **Skip / later:** Matroid theory, exchange-argument proofs.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

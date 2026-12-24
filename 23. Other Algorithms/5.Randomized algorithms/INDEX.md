@@ -1,5 +1,9 @@
 # 23.6 Randomized Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
+> **Focus on:** Reservoir sampling, MinHash, LSH, HyperLogLog idea. These connect directly to vector search and data dedup.  
+> **Skip / later:** Proofs of randomised bounds.
+
 > Given your Data Science background, this topic should feel like "home turf" — probability + algorithms. Top AI labs specifically probe this intersection.
 
 ## 📚 Concepts (Basic → Extra-Hard)

@@ -1,5 +1,9 @@
 # 23.3 Divide and Conquer
 
+> **⭐ Priority for my target (senior AI engineer roles): ⚪ OPTIONAL**  
+> **Focus on:** Merge sort, quickselect and count inversions (already in other folders). Know what FFT/Strassen are in one line.  
+> **Skip / later:** Implementing FFT, Karatsuba, Strassen.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

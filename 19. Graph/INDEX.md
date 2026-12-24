@@ -1,5 +1,9 @@
 # 19. Graph Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** BFS/DFS, topological sort, Union-Find, Dijkstra, cycle detection. Then MST and Bellman-Ford if time allows.  
+> **Skip / later:** Max flow, Tarjan/bridges/articulation points, Floyd-Warshall proofs (optional).
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic
@@ -28,7 +32,7 @@
 - Word Ladder / Bidirectional BFS (meet-in-the-middle BFS optimization)
 
 ### Extra-Hard / Competitive
-- **Max Flow — Ford-Fulkerson / Edmonds-Karp / Dinic's Algorithm** (network flow, O(VE²) / O(E√V) resp.) — asked at top quant/HFT and some FAANG research-adjacent roles
+- **Max Flow — Ford-Fulkerson / Edmonds-Karp / Dinic's Algorithm** (network flow, O(VE²) / O(E√V) resp.) — optional, rarely asked in AI engineer interviews
 - **Bipartite Matching** (Hopcroft-Karp algorithm) — job assignment, matching problems
 - Johnson's Algorithm (all-pairs shortest path for sparse graphs with negative weights, combines Bellman-Ford + Dijkstra)
 - Eulerian Path/Circuit (Hierholzer's Algorithm)

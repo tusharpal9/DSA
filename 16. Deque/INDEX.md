@@ -1,5 +1,9 @@
 # 16. Deque (Double-Ended Queue)
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD (1-2 days)**  
+> **Focus on:** Monotonic deque for sliding window max, 0-1 BFS idea.  
+> **Skip / later:** 2D deque windows, amortisation proofs.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

@@ -1,5 +1,9 @@
 # 17. Tree
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Traversals (recursive + iterative), BST ops, LCA, diameter, serialize/deserialize, tree DP basics. Know B+ tree concept for DB indexing.  
+> **Skip / later:** Implementing AVL/Red-Black/B-trees, HLD, centroid decomposition.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic
@@ -25,7 +29,7 @@
 - Binary Indexed Tree of Trees / Merge Sort Tree (2D range queries)
 
 ### Extra-Hard / Competitive
-- **Heavy-Light Decomposition** — path queries on trees in O(log² n) (competitive programming, asked at top quant/HFT shops)
+- **Heavy-Light Decomposition** — path queries on trees in O(log² n) (competitive programming, optional, not needed for AI engineer interviews)
 - **Lowest Common Ancestor with Binary Lifting** (O(log n) per query after O(n log n) preprocessing) — asked in advanced interviews
 - Euler Tour + Segment Tree for subtree queries
 - Persistent Segment Trees (version-controlled range queries) — very advanced, shows elite depth if you can discuss it

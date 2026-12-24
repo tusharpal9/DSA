@@ -1,5 +1,9 @@
 # 1. Logic Building — Programming Fundamentals & Problem-Solving Mindset
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST (light, max 1 week)**  
+> **Focus on:** You already write Python daily. Do 10-15 basic problems for syntax speed, revise the Python Basics notebooks, then move to `3. Array`. Skip the 50-problem basic grind and the full MIT 6.042J course.  
+> **Skip / later:** Discrete math proofs, pattern printing beyond 2-3 problems, CP fast I/O.
+
 > **Goal:** Before DSA patterns, you need raw "code fluency" — translating a thought into working code fast, without googling syntax. This is the #1 gap for experienced folks coming from Python/Data Science background who never did hardcore CP/SDE-style coding.
 
 ## 🎯 Why this matters for you specifically
@@ -36,7 +40,7 @@ Core building blocks to refresh (map to your existing `1.md`, `Maths for Compute
 
 Work strictly in this order. Do NOT skip to Medium/Hard before Basic/Easy is fluent — you're rebuilding syntax speed, not just logic.
 
-### `2.Basic Problems/` — Syntax fluency (aim: 40-50 problems, <10 min each)
+### `2.Basic Problems/` — Syntax fluency (aim: 10-15 problems, <10 min each — you already code daily, so don't over-invest here)
 - FizzBuzz variants, number reversal, palindrome check, prime check, Armstrong/perfect numbers
 - Pattern printing (stars/pyramids/diamonds) — trains nested loop control
 - Simple math: factorial, Fibonacci (iterative), GCD/LCM, digit sum
@@ -46,7 +50,7 @@ Work strictly in this order. Do NOT skip to Medium/Hard before Basic/Easy is flu
 **Resource:** [HackerRank "30 Days of Code"](https://www.hackerrank.com/domains/tutorials/30-days-of-code) · [GfG Basic Programming](https://www.geeksforgeeks.org/basic-coding-problems/)
 
 ### `3.Easy Problems/` — Apply basic patterns
-- LeetCode Easy tag (100+ solved target): [leetcode.com/problemset/?difficulty=EASY](https://leetcode.com/problemset/?difficulty=EASY)
+- LeetCode Easy (10-15 here as warm-up; the rest come from topic folders 3-21): [leetcode.com/problemset/?difficulty=EASY](https://leetcode.com/problemset/?difficulty=EASY)
 - Focus problems: `two-sum`, `valid-parentheses`, `best-time-to-buy-and-sell-stock`, `reverse-linked-list`, `merge-two-sorted-lists`, `maximum-subarray`, `climbing-stairs`, `valid-anagram`, `contains-duplicate`
 
 ### `4.Medium Problems/` — Multi-step logic, combining 2+ concepts
@@ -75,7 +79,7 @@ Work strictly in this order. Do NOT skip to Medium/Hard before Basic/Easy is flu
 
 ## ✅ Mastery Checklist
 - [ ] Can write any Basic-level program in <5 min without IDE autocomplete
-- [ ] Solved 50+ Easy, 30+ Medium from LeetCode
-- [ ] Comfortable with Python fast I/O (`sys.stdin.readline`, `sys.stdout.write`)
+- [ ] Solved 10-15 Basic + 10-15 Easy warm-up problems (the rest come from folders 3-21)
+- [ ] Fluent with the Python interview toolkit: `collections` (Counter, defaultdict, deque), `heapq`, `bisect`, `itertools`, `sorted(key=...)`, `functools.lru_cache`
 - [ ] Can explain Big-O of your own code out loud while writing it
-- [ ] Refreshed discrete math: proofs by induction, basic combinatorics, modular arithmetic
+- [ ] (Optional) Refreshed discrete math: basic combinatorics, modular arithmetic, GCD

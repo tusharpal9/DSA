@@ -1,6 +1,10 @@
 # 26. CS Fundamentals (OS, DBMS, Computer Networks, OOP)
 
-> Top-tier companies (especially product-based like Google, Amazon, Microsoft, and quant firms) test core CS fundamentals for senior candidates to verify depth beyond memorized patterns. Given your C background (however old) and Python-heavy recent years, this folder rebuilds systems-level thinking.
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
+> **Focus on:** GIL / asyncio / multiprocessing, SQL + window functions, ACID/isolation, HTTP/REST/gRPC, processes vs threads.  
+> **Skip / later:** CPU scheduling algorithm numericals, Banker's algorithm, C pointer refresh, metaclasses.
+
+> Top-tier companies (especially product-based like Google, Amazon, Microsoft) test core CS fundamentals for senior candidates to verify depth beyond memorized patterns. Given your C background (however old) and Python-heavy recent years, this folder rebuilds systems-level thinking.
 
 ## 📚 26.1 Operating Systems
 - Process vs Thread, Process states, Context switching

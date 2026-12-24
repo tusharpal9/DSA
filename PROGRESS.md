@@ -1,4 +1,27 @@
-# 📊 Progress Tracker — Month 1 (Weeks 1-4)
+# 📊 Progress Tracker — Month 1 (24 Dec 2026 – 23 Jan 2027)
+
+## 🗓️ Weekly Plan
+| Week | Dates | DSA | Parallel track |
+|---|---|---|---|
+| 1 | 24 – 30 Dec | Python Basics revision (notebooks 1-7), 10-15 Basic problems, Big-O basics | Read `INDEX.md` + folder 25 intro; list your 2 deep-dive projects |
+| 2 | 31 Dec – 6 Jan | `3. Array` Easy + first Mediums | Chip Huyen *Designing ML Systems* ch. 1 |
+| 3 | 7 – 13 Jan | `3. Array` Mediums + `4. Searching` | Write 1 RAG system design doc (folder 25) |
+| 4 | 14 – 23 Jan | `6. Hashing` + `5. Sorting` (light) + revision of weeks 1-3 | Draft 5 STAR stories (folder 27) |
+
+## 🔥 Streak Log (one commit = one ✅)
+| Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---|---|---|---|---|---|---|
+| 1 | | | | ✅ 24 Dec | | | |
+| 2 | | | | | | | |
+| 3 | | | | | | | |
+| 4 | | | | | | | |
+
+## 🔁 Revision Queue (re-solve without looking on day 3, 7, 21)
+| Problem | Solved on | Day 3 | Day 7 | Day 21 |
+|---|---|---|---|---|
+| | | ⬜ | ⬜ | ⬜ |
+
+---
 
 > Convention: for each problem you attempt, create a file **inside that topic's folder** named `<slug>.py` (e.g. `3. Array/two-sum.py`), starting from the `_templates/solution_template.py` template. Then check it off here.
 >
@@ -11,10 +34,11 @@ Legend: **D** = Difficulty (E/M/H/X=Extra-Hard)
 ## 1. Logic Building
 | Status | Problem / Task | D | Notes |
 |---|---|---|---|
-| ⬜ | 50 Basic syntax problems (`2.Basic Problems/`) | E | pattern printing, math basics |
-| ⬜ | 30+ Easy LeetCode problems (`3.Easy Problems/`) | E | two-sum, valid-parentheses, best-time-to-buy-and-sell-stock |
-| ⬜ | Discrete math refresh (induction, combinatorics, modular arithmetic) | - | MIT 6.042J |
-| ⬜ | 10+ Medium problems (`4.Medium Problems/`) | M | 3sum, group-anagrams, rotate-image |
+| ⬜ | Revise Python Basics notebooks 1-7 (run every cell) | E | done = can explain each cell |
+| ⬜ | 10-15 Basic syntax problems (`2.Basic Problems/`) | E | reverse, palindrome, prime, GCD, digit sum |
+| ⬜ | 10-15 Easy LeetCode warm-ups (`3.Easy Problems/`) | E | valid-parentheses, climbing-stairs, valid-anagram |
+| ⬜ | Python toolkit: Counter, defaultdict, deque, heapq, bisect, lru_cache | - | 1 small example each |
+| ⬜ | (Optional) Discrete math basics: combinatorics, modular arithmetic | - | only if time allows |
 
 ## 2. Learn about Complexities
 | Status | Topic | Notes |
@@ -23,7 +47,7 @@ Legend: **D** = Difficulty (E/M/H/X=Extra-Hard)
 | ⬜ | Solve 5 recurrence relations by hand | T(n)=2T(n/2)+n, T(n)=T(n-1)+n, etc. |
 | ⬜ | Master Theorem — all 3 cases memorized | |
 | ⬜ | Amortized analysis (dynamic array append) | |
-| ⬜ | P vs NP vs NP-Complete vs NP-Hard — can name 5 NP-Complete problems | |
+| ⬜ | (Optional) P vs NP definitions | one-line understanding is enough |
 
 ## 3. Array
 | Status | Problem | D | Notes |
@@ -62,15 +86,15 @@ Legend: **D** = Difficulty (E/M/H/X=Extra-Hard)
 ## 5. Sorting Algorithm
 | Status | Task | Notes |
 |---|---|---|
-| ⬜ | Implement Bubble, Selection, Insertion sort from scratch | |
+| ⬜ | Implement Insertion sort once (skip Bubble/Selection repeats) | |
 | ⬜ | Implement Merge Sort from scratch | + count inversions variant |
 | ⬜ | Implement Quick Sort (random pivot + 3-way partition) | |
 | ⬜ | Implement Heap Sort from scratch | |
-| ⬜ | Implement Counting Sort / Radix Sort | |
+| ⬜ | Implement Counting Sort (Radix optional) | |
 | ⬜ | merge-sorted-array | E |
 | ⬜ | kth-largest-element-in-an-array (quickselect) | M |
 | ⬜ | sort-list | M |
-| ⬜ | count-of-smaller-numbers-after-self | H |
+| ⬜ | (Optional) count-of-smaller-numbers-after-self | H |
 
 ## 6. Hashing
 | Status | Problem | D | Notes |
@@ -82,19 +106,19 @@ Legend: **D** = Difficulty (E/M/H/X=Extra-Hard)
 | ⬜ | subarray-sum-equals-k | M | |
 | ⬜ | longest-consecutive-sequence | M | |
 | ⬜ | lru-cache | M | design |
-| ⬜ | Implement a HashMap from scratch (chaining + resize) | X | |
-| ⬜ | lfu-cache | H | |
-| ⬜ | Implement Consistent Hashing ring (design) | X | |
+| ⬜ | Implement a HashMap from scratch (chaining + resize) | M | good for LLD rounds |
+| ⬜ | (Optional) lfu-cache | H | after LRU is easy |
+| ⬜ | (Optional) Consistent Hashing ring | X | do it in Month 3 with System Design |
 
 ---
 
 ## 📈 Weekly Review (fill in every Sunday)
-| Week | Problems solved | Weak areas found | Plan for next week |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| Week | Problems solved | Revised | Design/ML work done | Weak areas found | Plan for next week |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
 
 ---
-Next tracker: create `PROGRESS.md` sections for Month 2 (Two Pointer → Deque) once Month 1 is ~70% done — copy this file's format and pull problems from each folder's `INDEX.md`.
+Next tracker (around 20 Jan): create `PROGRESS.md` sections for Month 2 (Two Pointer → Deque) once Month 1 is ~70% done — copy this file's format and pull problems from each folder's `INDEX.md`.

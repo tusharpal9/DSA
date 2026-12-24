@@ -1,5 +1,9 @@
 # 13. Linked List
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Reverse, merge, fast/slow, LRU cache, merge-k-lists.  
+> **Skip / later:** XOR linked list, persistent/lock-free lists, skip list implementation (concept only).
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

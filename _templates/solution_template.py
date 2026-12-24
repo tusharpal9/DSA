@@ -3,11 +3,16 @@ Problem   : <Problem Name>
 Link      : <LeetCode / GfG / CSES URL>
 Difficulty: Easy | Medium | Hard | Extra-Hard
 Pattern   : <e.g. Two Pointer, Sliding Window, Kadane's, Binary Search on Answer>
+Solved on : <YYYY-MM-DD>   Time taken: <min>   Hints used: yes/no
+Revise on : day 3 <date> | day 7 <date> | day 21 <date>
+Companies : <tags from LeetCode/NeetCode, if any>
 
 Approach
 --------
 1. Brute force idea (if any) + why it's not optimal:
 2. Optimal idea:
+3. Edge cases I checked:
+4. Mistake I made / what to remember next time:
 
 Time Complexity : O(...)
 Space Complexity: O(...)

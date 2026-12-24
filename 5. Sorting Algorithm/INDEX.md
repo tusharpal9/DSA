@@ -1,5 +1,9 @@
 # 5. Sorting Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD (3-4 days)**  
+> **Focus on:** Merge sort, quick sort, heap sort, quickselect, counting sort, custom comparators, Timsort at a high level.  
+> **Skip / later:** Sorting networks, sample sort, implementing bubble/selection more than once.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic (implement from scratch, know complexity + stability of each)
@@ -36,7 +40,7 @@
 - 🎥 **Abdul Bari — Sorting Algorithms Playlist** (best visual/intuition build, all algorithms)
 - 📘 CLRS Ch.6,7,8 (Heapsort, Quicksort, Sorting in Linear Time) — the authoritative treatment
 - 🎥 [MIT 6.006 — Sorting lectures](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
-- 📄 [Timsort explained (Python source deep-dive)](https://github.com/python/cpython/blob/main/Objects/listsort.txt) — read this, it's genuinely asked at Google/quant shops
+- 📄 [Timsort explained (Python source deep-dive)](https://github.com/python/cpython/blob/main/Objects/listsort.txt) — skim the idea (runs + merging); you only need a high-level explanation
 - Paid: AlgoExpert Sorting module, Educative "Sorting Algorithms" course
 
 ## 🧩 Curated Problems

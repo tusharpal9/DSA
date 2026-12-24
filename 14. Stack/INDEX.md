@@ -1,5 +1,9 @@
 # 14. Stack
 
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
+> **Focus on:** Monotonic stack, min stack, histogram, decode string, basic calculator II.  
+> **Skip / later:** Basic calculator III, interpreter design.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

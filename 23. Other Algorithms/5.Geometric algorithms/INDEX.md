@@ -1,5 +1,9 @@
 # 23.5 Geometric Algorithms
 
+> **⭐ Priority for my target (senior AI engineer roles): ⚪ OPTIONAL / skip**  
+> **Focus on:** KD-tree idea only (links to KNN / vector search).  
+> **Skip / later:** Convex hull, sweep line implementations.
+
 ## 📚 Concepts (Basic → Extra-Hard)
 
 ### Basic

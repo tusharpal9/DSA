@@ -1,6 +1,10 @@
 # 25. ML System Design (Machine Learning System Design)
 
-> As a Data Scientist/AI Engineer targeting top AI-focused companies (Google DeepMind, OpenAI, Anthropic, Meta AI, Amazon/Netflix ML teams, top quant/AI startups), ML System Design rounds are often the **deciding factor** — more important than pure LeetCode DSA for these roles. This is your biggest differentiator folder.
+> **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST — your #1 differentiator**  
+> **Focus on:** RAG, LLM serving, evaluation, agents, recommendation/ranking, monitoring. Start here early and keep going all 6 months.  
+> **Skip / later:** Distributed training internals unless the role is model-training heavy.
+
+> As a Data Scientist/AI Engineer targeting top AI-focused companies (Google, Microsoft, Amazon, NVIDIA, Databricks, Meta, well-funded AI product companies and startups, remote-first AI teams, NZ tech companies), ML System Design rounds are often the **deciding factor** — more important than pure LeetCode DSA for these roles. This is your biggest differentiator folder.
 
 ## 📚 Concepts (Basic → Extra-Hard)
 
@@ -32,6 +36,22 @@ Use this framework for every design question: **Clarify requirements → Frame a
 - Multi-modal systems (text+image), Agentic systems (tool use, function calling, planning loops)
 - Distributed training (data/model/pipeline parallelism, ZeRO/DeepSpeed concepts) — for roles touching large model training
 
+### 🧪 LLM Evaluation, Agents & Production (added — what senior AI engineer interviews ask most in 2026)
+- **Evaluation**: offline eval sets (golden datasets), RAG metrics (context precision/recall, faithfulness, answer relevance — RAGAS-style), LLM-as-judge and its biases, human eval, regression testing on every prompt/model change, online A/B tests
+- **Agents**: tool/function calling, planning loops (ReAct), multi-agent orchestration, memory (short/long-term), MCP-style tool protocols, failure handling (retries, loops, timeouts), when NOT to use an agent
+- **Guardrails & safety**: prompt injection defence, PII redaction, output validation (structured outputs / JSON schema), content filters, jailbreak testing
+- **Cost & latency**: token budgeting, prompt caching, semantic caching, model routing (small model first, large model fallback), streaming, batching, distillation to smaller models
+- **Observability**: tracing each LLM call (prompt, tokens, latency, cost), drift in queries, feedback loops, incident handling
+- **Regulated domains (your Optum/healthcare edge)**: PHI handling, audit trails, explainability, human-in-the-loop review, data residency
+
+### 🗣️ How to answer (45-min ML/LLM system design round)
+1. Clarify the business goal and success metric (5 min)
+2. Baseline first: simplest version that works (rules / prompt + RAG) (5 min)
+3. Data + retrieval / features (10 min)
+4. Model choice and serving (10 min)
+5. Evaluation offline + online (8 min)
+6. Monitoring, cost, failure modes, iteration (7 min)
+
 ---
 
 ## 🌍 Best Resources
@@ -55,6 +75,11 @@ Use this framework for every design question: **Clarify requirements → Frame a
 - Design an LLM-powered customer support chatbot at scale (serving, caching, guardrails, cost optimization)
 - Design a real-time content moderation / spam classifier system
 - Design an ML feature store used by 50+ teams
+- Design an **LLM evaluation pipeline** that runs on every prompt/model change (golden sets, LLM-as-judge, dashboards, release gates)
+- Design an **agentic workflow** for a business process (e.g. claims/prior-authorisation review in healthcare) with tools, human approval and audit logs
+- Design a **multi-tenant RAG platform** (per-tenant indexes, access control on documents, cost per tenant)
+- Design **document understanding** for scanned PDFs (OCR / vision-language model, extraction, validation, confidence-based human review)
+- Rewrite one of your **real Optum/Wipro projects** as a system design doc — be ready to defend every choice in a project deep-dive round
 
 ## ✅ Mastery Checklist
 - [ ] Read "Designing Machine Learning Systems" (Chip Huyen) fully
