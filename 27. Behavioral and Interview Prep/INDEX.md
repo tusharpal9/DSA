@@ -1,6 +1,6 @@
 # 27. Behavioral & Interview Prep (Non-Technical, but Deal-Breaking)
 
-> At the 7 YOE / top-10-company / high-comp level, behavioral rounds and negotiation skills often determine the FINAL offer amount and level, not just pass/fail. Do not neglect this folder — many strong coders lose 20-40% potential comp by being weak here.
+> At the senior level (8+ years) at top companies, behavioral rounds and negotiation skills often determine the FINAL offer amount and level, not just pass/fail. Do not neglect this folder — many strong coders lose 20-40% potential comp by being weak here.
 
 ## 📚 Concepts
 
@@ -14,7 +14,7 @@
 ### 27.2 Resume & Story Positioning (for your specific profile)
 - Position your 7 yrs as: Data Scientist/AI Engineer with production ML delivery + now demonstrably strong CS fundamentals (this repo is your proof)
 - Quantify impact in every story (%, ₹/​$ saved, latency reduced, model accuracy improved, scale of data/users handled)
-- Prepare an "why are you doing DSA prep at 7 YOE" narrative — frame as intentional leveling-up for top-tier scope, not a weakness
+- Prepare an "why are you doing DSA prep at 8+ years of experience" narrative — frame as intentional leveling-up for top-tier scope, not a weakness
 
 ### 27.3 Interview Logistics for Top 10 / High-Comp Roles
 - Typical loop for Senior/Staff DS-AI roles: 1-2 DSA rounds + 1-2 ML/ML-System-Design rounds + 1 System Design (HLD) round + 1-2 Behavioral rounds + optionally a take-home/case study

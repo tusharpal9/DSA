@@ -1,5 +1,5 @@
 # DSA + System Design + ML System Design — Master Index
-### Target: Top-10 global company offer, ~2 Cr/yr (from 18 LPA, 7 YOE Data Scientist/AI Engineer)
+### Goal: interview-ready for senior AI engineer / data scientist roles at top global tech companies
 
 ## Overview
 Every folder below now has its own **`INDEX.md`** with: concepts (basic → extra-hard), best free + paid resources, curated coding problems by difficulty, and a mastery checklist. This root file is your **navigation hub + 6-month roadmap**. Open each folder's `INDEX.md` for the deep content.
