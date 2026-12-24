@@ -1,7 +1,19 @@
-# DSA — Top-10 Global Company Prep
+# DSA, System Design and ML System Design Prep
 
-DSA + System Design + ML System Design repo, built for cracking a **top-10 global, high-paying (~2 Cr/yr) Data Scientist / AI Engineer role**, coming from 7 YOE / 18 LPA (Pune).
+Structured practice for senior AI engineer and data scientist interviews: data structures and algorithms, system design, ML system design, CS fundamentals and behavioral prep.
 
-👉 Start here: [`INDEX.md`](INDEX.md) — full 6-month roadmap + links to every topic's detailed guide (concepts, best free+paid resources, curated problems, mastery checklist).
+👉 Start here: [`INDEX.md`](INDEX.md) — the full 6-month roadmap, with links to every topic's guide (concepts, resources, curated problems and a mastery checklist).
 
-Every numbered folder (`1.` through `27.`) has its own `INDEX.md` with everything needed to go from basics to extra-hard/competitive level in that topic — plus 4 extra folders beyond pure DSA: System Design, ML System Design, CS Fundamentals, and Behavioral/Interview Prep.
+## How this repo is organised
+
+- Folders `1.` to `23.` cover DSA topics, from logic building to advanced algorithms.
+- Folders `24.` to `27.` cover System Design, ML System Design, CS Fundamentals and Behavioral/Interview Prep.
+- Each folder has its own `INDEX.md` with the topic plan.
+- Solutions live inside the topic folder as `<problem-slug>.py`, written from [`_templates/solution_template.py`](_templates/solution_template.py) with approach, complexity and test cases.
+- Progress is tracked in [`PROGRESS.md`](PROGRESS.md).
+
+## Run a solution
+
+```bash
+python "3. Array/two-sum.py"
+```
