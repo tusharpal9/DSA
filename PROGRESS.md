@@ -11,7 +11,7 @@
 ## 🔥 Streak Log (one commit = one ✅)
 | Week | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| 1 | | | | ✅ 24 Dec | | | |
+| 1 | | | | ✅ 24 Dec | ✅ 25 Dec | | |
 | 2 | | | | | | | |
 | 3 | | | | | | | |
 | 4 | | | | | | | |
@@ -21,7 +21,7 @@
 ## 🔁 Revision Queue (re-solve without looking on day 3, 7, 21)
 | Problem | Solved on | Day 3 | Day 7 | Day 21 |
 |---|---|---|---|---|
-| | | ⬜ | ⬜ | ⬜ |
+| [unique-paths](21.%20Dynamic%20Programming/unique-paths.py) (hints used) | 25 Dec | ⬜ 28 Dec | ⬜ 1 Jan | ⬜ 15 Jan |
 
 ---
 
