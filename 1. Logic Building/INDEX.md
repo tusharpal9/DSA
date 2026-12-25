@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST (light, max 1 week)**  
 > **Focus on:** You already write Python daily. Do 10-15 basic problems for syntax speed, revise the Python Basics notebooks, then move to `3. Array`. Skip the 50-problem basic grind and the full MIT 6.042J course.  
 > **Skip / later:** Discrete math proofs, pattern printing beyond 2-3 problems, CP fast I/O.
+> 📝 **Theory notes (Google Docs):** [Python](https://docs.google.com/document/d/1Rbnn9bs2aMcppKpcdIPCE-Q1UHpa6jV6Mprtj2ituHY/edit) · [Foundations → DSA](https://docs.google.com/document/d/1AzNDPxFcUQCGpJxQddL_T_i61fLv2D0JI-V9SCjIo1o/edit) — see [`SYNC.md`](../SYNC.md)
 
 > **Goal:** Before DSA patterns, you need raw "code fluency" — translating a thought into working code fast, without googling syntax. This is the #1 gap for experienced folks coming from Python/Data Science background who never did hardcore CP/SDE-style coding.
 

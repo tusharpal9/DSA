@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
 > **Focus on:** STAR stories from your Optum/Wipro work, project deep-dive, negotiation, notice-period strategy.  
 > **Skip / later:** Memorising all Amazon LPs unless interviewing at Amazon.
+> 📝 **Theory notes (Google Docs):** [Career and visibility](https://docs.google.com/document/d/1WiiGdlckNt5Vf_gY9vafR0W317eq5DMvw-upLDWw94c/edit) · [Business and leadership](https://docs.google.com/document/d/1VeMNngezOS36ww5aJFpYnE8Cm8hjRsG4SBM2wO-gKl8/edit) — see [`SYNC.md`](../SYNC.md)
 
 > At the senior level (8+ years) at top companies, behavioral rounds and negotiation skills often determine the FINAL offer amount and level, not just pass/fail. Do not neglect this folder — many strong coders lose 20-40% potential comp by being weak here.
 

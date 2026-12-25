@@ -16,6 +16,8 @@
 | 3 | | | | | | | |
 | 4 | | | | | | | |
 
+> Sunday review: also open [`SYNC.md`](SYNC.md) and update the matching Google Doc / repo folder.
+
 ## 🔁 Revision Queue (re-solve without looking on day 3, 7, 21)
 | Problem | Solved on | Day 3 | Day 7 | Day 21 |
 |---|---|---|---|---|

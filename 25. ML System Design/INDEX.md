@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST — your #1 differentiator**  
 > **Focus on:** RAG, LLM serving, evaluation, agents, recommendation/ranking, monitoring. Start here early and keep going all 6 months.  
 > **Skip / later:** Distributed training internals unless the role is model-training heavy.
+> 📝 **Theory notes (Google Docs):** [6_RAG](https://docs.google.com/document/d/1FIuTUBolcfw_yL0-6VzD_k_qtuP3-ov2-dCBqAuluuU/edit) · [Agentic AI](https://docs.google.com/document/d/1gWzkZUkXSW2oqvloqoTqIZISvIvtID-GOl7R91UiqQ8/edit) · [LLM evaluation and safety](https://docs.google.com/document/d/1ltP9tnf5KsPk8iyPd0VkszJeHcB5TefcB0OAc-o6-rg/edit) · [Model optimization and serving](https://docs.google.com/document/d/1QvLE5kMp4xP9_RGKwbUkK5PDJnW1NoZrgl88iADtTl8/edit) — see [`SYNC.md`](../SYNC.md)
 
 > As a Data Scientist/AI Engineer targeting top AI-focused companies (Google, Microsoft, Amazon, NVIDIA, Databricks, Meta, well-funded AI product companies and startups, remote-first AI teams, NZ tech companies), ML System Design rounds are often the **deciding factor** — more important than pure LeetCode DSA for these roles. This is your biggest differentiator folder.
 

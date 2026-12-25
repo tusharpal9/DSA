@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
 > **Focus on:** HLD framework, caching, queues, DB scaling, rate limiter, plus AI-infra designs (LLM gateway, vector search, semantic cache).  
 > **Skip / later:** Building Paxos/Raft details beyond a high-level explanation, CRDT internals.
+> 📝 **Theory notes (Google Docs):** [System design](https://docs.google.com/document/d/1Zlo9uX2HXJ8hFot2pkRXAhGh614AXWbh7G-yYIY4eJY/edit) · [Cloud](https://docs.google.com/document/d/1rKF8c42E_ePquIsRQ6g9irujNUMzODLri7BrEBV7P3c/edit) · [Data engineering](https://docs.google.com/document/d/1-APJh8n27rUMOF3m0RYzNbwm6KR3Y5RwILl9Qau5ug8/edit) · [Engineering and deployment](https://docs.google.com/document/d/1JRSr7EyGZcTjYOu6XHxs1n5jHRhfAAcuiXs_GoovKKg/edit) — see [`SYNC.md`](../SYNC.md)
 
 > Top product companies (Google, Microsoft, Amazon, Atlassian, Uber, Flipkart, Razorpay, Databricks, plus remote-first and NZ tech companies) test System Design heavily for 8+ years candidates — often MORE than pure DSA at your experience level. This folder is as important as any DSA topic here.
 

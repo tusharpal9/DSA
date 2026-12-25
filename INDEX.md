@@ -20,6 +20,8 @@ Every folder below now has its own **`INDEX.md`** with: concepts (basic → extr
 - **Timebox:** stuck for 25 min → read the hint/solution → write it yourself → schedule a re-solve
 - **Sunday review (30 min):** fill the weekly table in `PROGRESS.md`, pick next week's problems
 
+🔗 **Google Docs ↔ GitHub:** theory notes live in Google Drive "2 CR Plan", practice lives here. See [`SYNC.md`](SYNC.md) for which doc matches which folder.
+
 👉 **Tracking progress?** Use [`PROGRESS.md`](PROGRESS.md) (Month 1 checklist) + `_templates/solution_template.py` — create one `<slug>.py` file per problem inside its topic folder, then check it off in `PROGRESS.md`.
 
 ---

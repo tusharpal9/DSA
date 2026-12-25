@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟢 MUST**  
 > **Focus on:** writing ML/LLM building blocks in plain Python + NumPy (and PyTorch where stated) in 30-45 minutes, explaining shapes and complexity as you go.  
 > **Skip / later:** CUDA kernels, writing a full training framework.
+> 📝 **Theory notes (Google Docs):** [Machine learning](https://docs.google.com/document/d/1SawDH7Ie_4U6OHorwoC0qQGIXa_AiPZhpvz0ImczD38/edit) · [Deep learning](https://docs.google.com/document/d/1O1avewKQU073o1ovGPD1QdQOk_oj0dt5eHbDoiml2E8/edit) · [1_LLM internals](https://docs.google.com/document/d/1NaqAz4KdyfqdkQ5Kphs4pRmqUwSRPFGIqOkbt0-wogc/edit) · [Data handling](https://docs.google.com/document/d/1FiQKNopWOPYrI1oaFMp4mIF6WEruSyHPdASF7GZsBpM/edit) — see [`SYNC.md`](../SYNC.md)
 
 > **Why this folder exists:** many AI engineer, ML engineer and applied scientist loops now replace one LeetCode round with an **ML coding round**: "implement attention", "write k-means", "build a mini RAG retriever", "make these 100 API calls concurrently". Pure DSA prep does not cover this. Start this folder in **Month 2** and do 1-2 problems a week alongside DSA.
 

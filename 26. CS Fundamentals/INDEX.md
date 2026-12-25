@@ -3,6 +3,7 @@
 > **⭐ Priority for my target (senior AI engineer roles): 🟡 SHOULD**  
 > **Focus on:** GIL / asyncio / multiprocessing, SQL + window functions, ACID/isolation, HTTP/REST/gRPC, processes vs threads.  
 > **Skip / later:** CPU scheduling algorithm numericals, Banker's algorithm, C pointer refresh, metaclasses.
+> 📝 **Theory notes (Google Docs):** [Foundations → SQL](https://docs.google.com/document/d/1AzNDPxFcUQCGpJxQddL_T_i61fLv2D0JI-V9SCjIo1o/edit) · [Python](https://docs.google.com/document/d/1Rbnn9bs2aMcppKpcdIPCE-Q1UHpa6jV6Mprtj2ituHY/edit) — see [`SYNC.md`](../SYNC.md)
 
 > Top-tier companies (especially product-based like Google, Amazon, Microsoft) test core CS fundamentals for senior candidates to verify depth beyond memorized patterns. Given your C background (however old) and Python-heavy recent years, this folder rebuilds systems-level thinking.
 
