@@ -1,17 +1,14 @@
-from typing import List
-def find_duplicate(nums: List[int]) -> int:
-    # TODO: write your solution here (start with the set approach)
-    '''
-    seen = set()
-    for num in nums:
-        if num in seen:
-            return num
-        seen.add(num) 
-    '''
-    length = len(nums)
-    for i in range(length-1):
-        if nums[i]==nums[i+1]:
-            return nums[i]
-nums=[1, 3, 4, 2, 2]
-result = find_duplicate(list(nums))
-print(result)
+from math import lcm
+
+x = 3
+a = 2 
+b = 3
+c = 5
+#`Three sets: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| - |A ∩ C| - |B ∩ C| + |A ∩ B ∩ C|`
+
+ab = lcm(a,b)
+bc = lcm(b,c)
+ac = lcm(a,c)
+abc= lcm(a,b,c)
+
+print((x//a)+(x//b)+(x//c)-(x//ab)-(x//bc)-(x//ac)+(x//abc))

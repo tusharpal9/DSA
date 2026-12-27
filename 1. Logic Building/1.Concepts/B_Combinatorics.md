@@ -81,7 +81,7 @@ print(len(list(itertools.permutations("ABC"))))# 6
 - 📄 [Permutation (Wikipedia)](https://en.wikipedia.org/wiki/Permutation) · [Combination (Wikipedia)](https://en.wikipedia.org/wiki/Combination)
 - 📄 [CP-Algorithms — Binomial coefficients](https://cp-algorithms.com/combinatorics/binomial-coefficients.html)
 - 📄 [Python `itertools` docs](https://docs.python.org/3/library/itertools.html)
-- 💻 Practice: [Unique Paths](https://leetcode.com/problems/unique-paths/) · [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) · [Permutations](https://leetcode.com/problems/permutations/) · [Combinations](https://leetcode.com/problems/combinations/) · [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/)
+- 💻 Practice: [Unique Paths](https://leetcode.com/problems/unique-paths/) -solve· [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) · [Permutations](https://leetcode.com/problems/permutations/) · [Combinations](https://leetcode.com/problems/combinations/) · [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/)
 
 ---
 
@@ -99,7 +99,8 @@ print(len(list(itertools.permutations("ABC"))))# 6
 
 **Read more:**
 - 📄 [Pigeonhole principle (Wikipedia)](https://en.wikipedia.org/wiki/Pigeonhole_principle)
-- 💻 Practice: [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) · [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · [Maximum Gap](https://leetcode.com/problems/maximum-gap/) (bucket + pigeonhole idea)
+- 💻 Practice: [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) Solve- Leetcode/DSA/DSA/6. Hashing/find-the-duplicate-number.py
+· [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · [Maximum Gap](https://leetcode.com/problems/maximum-gap/) (bucket + pigeonhole idea)
 
 ---
 
