@@ -65,8 +65,16 @@ def count_ugly(x: int, a: int, b: int, c: int) -> int:
 
 def nth_ugly_number(n: int, a: int, b: int, c: int) -> int:
     """Part B: smallest x such that count_ugly(x) >= n (binary search)."""
-    # TODO: write binary search here
-    pass
+    left = 1
+    right = 2 * 10**9
+    print('right',right)
+    while left < right:
+        mid = ((left+right)//2)
+        if  count_ugly(mid,a,b,c) < n:
+            left = mid +1
+        else:
+            right=mid
+    return left
 
 
 # ---------------------------------------------------------------------------
