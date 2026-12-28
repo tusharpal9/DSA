@@ -108,13 +108,33 @@ print(len(list(itertools.permutations("ABC"))))# 6
 
 **What it is (simple):** when counting things in groups that **overlap**, add the groups, then **subtract the overlap** you counted twice.
 
-`|A ∪ B| = |A| + |B| − |A ∩ B|`
+`Two sets: |A ∪ B| = |A| + |B| − |A ∩ B|`
+
+`Three sets: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| - |A ∩ C| - |B ∩ C| + |A ∩ B ∩ C|`
+
+
 For three sets: add singles, subtract pairs, add back the triple.
 
-**Example:** In a class, 20 like cricket, 15 like football, 5 like both. How many like at least one? `20 + 15 − 5 = 30`.
+**Example 1:** In a class, 20 like cricket, 15 like football, 5 like both. How many like at least one? `20 + 15 − 5 = 30`.
 
 Numbers 1-100 divisible by 2 or 3: `50 + 33 − 16 = 67` (16 numbers are divisible by 6).
 
+Let A be the set of integers from 1 to 100 that are multiples of 2, then ∣A∣=50.
+Let B be the set of integers from 1 to 100 that are multiples of 3, then ∣B∣=33. 
+Now, A ∩ B is the set of integers from 1 to 100 that are multiples of both 2 and 3, and hence are multiples of 6, implying 
+∣A∩B∣=16.
+|A ∪ B| = |A| + |B| − |A ∩ B|
+50 + 33 − 16 = 67
+
+**Example 2:**A local grocery store in the outback newly opened. They were offering 1 free bottle Marmite to every 11 th
+customer and 1 free pound of kangaroo meat for every 13 th
+customer. If there were 1000 customers that visited them on opening day, how many customers walked away with free goodies?
+
+
+• Customers getting Marmite |A| Divide 1000 by 11 and round down: |1000/11| = 90 customers.
+• Customers getting kangaroo meat |B|. Divide 1000 by 13 and round down: |1000/13|= 76 customers.
+• Customers getting both |A ∩ B| Since 11 and 13 share no common factors, their least common multiple is 11 x 13 = 143. Divide 1000 by 143 and round down: (1000 / 143 = 6) customers.
+• Final calculation. (90 + 76 - 6 = 160) unique customers.
 ```python
 n = 100
 print(n//2 + n//3 - n//6)   # 67
@@ -127,7 +147,8 @@ print(n//2 + n//3 - n//6)   # 67
 **Read more:**
 - 📄 [Inclusion–exclusion principle (Wikipedia)](https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle)
 - 📄 [CP-Algorithms — Inclusion-exclusion](https://cp-algorithms.com/combinatorics/inclusion-exclusion.html)
-- 💻 Practice: [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) · [Nth Magical Number](https://leetcode.com/problems/nth-magical-number/)
+- 💻 Practice: [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) Half solve- Leetcode/DSA/DSA/4. Searching Algorithms/ugly-number-iii.py
+ [Nth Magical Number](https://leetcode.com/problems/nth-magical-number/)
 
 ---
 
@@ -154,8 +175,15 @@ print(n//2 + n//3 - n//6)   # 67
 - 📄 [Recurrence relation (Wikipedia)](https://en.wikipedia.org/wiki/Recurrence_relation)
 - 📄 [Master theorem (Wikipedia)](https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms))
 - 🎥 Abdul Bari — "Recurrence Relations" and "Master Theorem" videos (YouTube)
+
+2.1.1 Recurrence Relation (T(n)= T(n-1) + 1) #1-https://www.youtube.com/watch?v=4V30R3I1vLI&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O&index=19,
+2.1.2 Recurrence Relation (T(n)= T(n-1) + n) #2-https://www.youtube.com/watch?v=IawM82BQ4II&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O&index=20
+2.1.3 Recurrence Relation (T(n)= T(n-1) + log n) #3-https://www.youtube.com/watch?v=MhT7XmxhaCE&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O&index=
+2.1.4 Recurrence Relation T(n)=2 T(n-1)+1 #4-https://www.youtube.com/watch?v=JvcqtZk2mng&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O&index=
+2.2 Masters Theorem Decreasing Function-https://www.youtube.com/watch?v=CyknhZbfMqc&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O&index=23
+
 - 📘 CLRS *Introduction to Algorithms*, chapter 4
-- 💻 Practice: [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) · [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) · [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
+- 💻 Practice: [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) solve · [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) · [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
 
 ---
 

@@ -34,7 +34,6 @@ from typing import List
 
 
 def find_duplicate(nums: List[int]) -> int:
-    # TODO: write your solution here (start with the set approach)
     '''
     length = len(nums)
     for i in range(length-1):

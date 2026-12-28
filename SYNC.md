@@ -22,6 +22,7 @@ My prep lives in two places. Each has its own job, so nothing is written twice:
 | [Foundations](https://docs.google.com/document/d/1AzNDPxFcUQCGpJxQddL_T_i61fLv2D0JI-V9SCjIo1o/edit) — Git, Linux, **DSA**, **SQL** | Folders `1`–`23` (DSA), [`26. CS Fundamentals`](26.%20CS%20Fundamentals/INDEX.md) (SQL) | DSA theory ↔ DSA practice code |
 | [Python](https://docs.google.com/document/d/1Rbnn9bs2aMcppKpcdIPCE-Q1UHpa6jV6Mprtj2ituHY/edit) | [`1. Logic Building`](1.%20Logic%20Building/INDEX.md) (Python Basics notebooks), [`26`](26.%20CS%20Fundamentals/INDEX.md) (GIL, asyncio) | Python theory ↔ notebooks |
 | [Math](https://docs.google.com/document/d/1PVOFVLyNrx1nIxaFJrJWUggWQxzOj5VBS9IQ5VbeF0Y/edit) — Stats, Linear algebra, Calculus, Optimization | [`1. Logic Building/1.Concepts`](1.%20Logic%20Building/1.Concepts/1.md) (chapters D, E, G) | Google Doc = ML maths depth; repo = CS maths + simple notes |
+| [Combinatorics Review (Topics 1-6)](https://docs.google.com/document/d/1v3-mSbpQjiyLjIqTYc0R_H5umjrxsTBZGSfY8PhFFw0/edit) (in Math folder) | [`1.Concepts/B_Combinatorics.md`](1.%20Logic%20Building/1.Concepts/B_Combinatorics.md) + solved problems: `21/unique-paths.py`, `6/find-the-duplicate-number.py`, `4/ugly-number-iii.py` | Revision summary ↔ full notes + code |
 | [Data handling](https://docs.google.com/document/d/1FiQKNopWOPYrI1oaFMp4mIF6WEruSyHPdASF7GZsBpM/edit) — NumPy, Pandas, EDA | [`28. AI-ML Coding Round`](28.%20AI-ML%20Coding%20Round/INDEX.md) §28.4 | Theory ↔ coding practice |
 | [Machine learning](https://docs.google.com/document/d/1SawDH7Ie_4U6OHorwoC0qQGIXa_AiPZhpvz0ImczD38/edit) | [`28`](28.%20AI-ML%20Coding%20Round/INDEX.md) §28.1, [`25. ML System Design`](25.%20ML%20System%20Design/INDEX.md) | Algorithms theory ↔ implement from scratch + design |
 | [Deep learning](https://docs.google.com/document/d/1O1avewKQU073o1ovGPD1QdQOk_oj0dt5eHbDoiml2E8/edit) | [`28`](28.%20AI-ML%20Coding%20Round/INDEX.md) §28.2 | NN/Transformer theory ↔ attention/MLP code |
@@ -42,3 +43,4 @@ My prep lives in two places. Each has its own job, so nothing is written twice:
 | Date | Changed in | What | Updated the other side? |
 |---|---|---|---|
 | 2026-12-24 | GitHub | Re-planned roadmap, added folder 28, maths notes in `1.Concepts` | ✅ Sync map created, links added both sides |
+| 2026-12-27 | Google Docs | Created "Combinatorics Review (Topics 1-6)" | ✅ Linked from `B_Combinatorics.md` and this map |
