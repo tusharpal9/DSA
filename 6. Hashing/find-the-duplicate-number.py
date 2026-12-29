@@ -33,19 +33,49 @@ Space Complexity: O(...)
 from typing import List
 
 
-def find_duplicate(nums: List[int]) -> int:
-    '''
-    length = len(nums)
-    for i in range(length-1):
-        if nums[i]==nums[i+1]:
-            return nums[i]
-    '''
+def find_duplicate_set(nums: List[int]) -> int:
+    # ---------------------------------------------------------------
+    # Approach 1: HASH SET  (solved 26 Dec)
+    # Idea  : walk through nums; if a number is already in the set,
+    #         it is the duplicate. Otherwise add it.
+    # Time  : O(n)       -> one pass, set lookup/insert is O(1)
+    # Space : O(n)       -> the set can hold up to n numbers
+    # Input : NOT modified ✅
+    # ---------------------------------------------------------------
     seen = set()
     for num in nums:
         if num in seen:
             return num
-        seen.add(num) 
+        seen.add(num)
 
+
+def find_duplicate_sort(nums: List[int]) -> int:
+    # ---------------------------------------------------------------
+    # Approach 2: SORT + COMPARE NEIGHBOURS  (Day-3 revision, 29 Dec)
+    # Idea  : after sorting, equal numbers sit next to each other,
+    #         so compare s[i] with s[i+1].
+    #         (My first try on 26 Dec compared neighbours WITHOUT
+    #          sorting -> failed on [3, 1, 3, 4, 2].)
+    # Time  : O(n log n) -> sorting dominates
+    # Space : O(1) extra (Python's Timsort may use up to O(n) inside)
+    # Input : MODIFIED ❌ -> s = nums is NOT a copy, both names point
+    #         to the same list, so s.sort() also reorders nums.
+    #         LeetCode says "do not modify nums".
+    #         Fix: s = sorted(nums) -> new list, but then space is O(n).
+    # ---------------------------------------------------------------
+    s = nums
+    s.sort()
+    for i in range(0, len(s) - 1):
+        if s[i] == s[i + 1]:
+            return s[i]
+
+
+# Which one to use in an interview?
+#   Set  -> fastest, O(n) time, keeps input safe (best default answer)
+#   Sort -> O(n log n), changes input; mention it as an alternative
+#   Follow-up (O(1) space, no modify): binary search on the answer,
+#   count numbers <= mid (pigeonhole) -> try on Day-7 revision, 2 Jan.
+find_duplicate = find_duplicate_set
 
 
 # ---------------------------------------------------------------------------
@@ -61,7 +91,9 @@ if __name__ == "__main__":
         ([2, 5, 9, 6, 9, 3, 8, 9, 7, 1, 4], 9),
     ]
 
-    for i, (nums, expected) in enumerate(test_cases, start=1):
-        result = find_duplicate(list(nums))
-        status = "PASS" if result == expected else "FAIL"
-        print(f"Test {i}: {status} | got={result} expected={expected}")
+    for fn in (find_duplicate_set, find_duplicate_sort):
+        print(f"--- {fn.__name__} ---")
+        for i, (nums, expected) in enumerate(test_cases, start=1):
+            result = fn(list(nums))
+            status = "PASS" if result == expected else "FAIL"
+            print(f"Test {i}: {status} | got={result} expected={expected}")
